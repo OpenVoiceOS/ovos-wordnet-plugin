@@ -105,7 +105,7 @@ When no translation plugin loads, or when the translation fails, you get the Eng
 | Language | Limit |
 | :--- | :--- |
 | Arabic | The `wn` package has no lexicon `omw-ar`, so each lookup finds nothing ([issue #23](https://github.com/OpenVoiceOS/ovos-wordnet-plugin/issues/23)). |
-| OMW lexicons | Hypernym, hyponym and holonym questions get no answer unless the `wn` database holds `omw-en:1.4` ([issue #25](https://github.com/OpenVoiceOS/ovos-wordnet-plugin/issues/25)). |
+| OMW lexicons | Hypernym, hyponym and holonym questions get no answer unless the `wn` database holds `omw-en:1.4`. Antonym questions get no answer, also with `omw-en:1.4` ([issue #25](https://github.com/OpenVoiceOS/ovos-wordnet-plugin/issues/25)). |
 | German | Antonym questions usually get no answer ([issue #26](https://github.com/OpenVoiceOS/ovos-wordnet-plugin/issues/26)). |
 
 A lookup holds one lock for all of WordNet.

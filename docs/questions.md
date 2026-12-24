@@ -100,6 +100,7 @@ Each cell shows one pattern from the locale file, where `(a|b)` means `a` or `b`
 | `gl-ES` | `que é {word}` | `cal é o antónimo de {word}` |
 
 The files under [`ovos_wordnet_plugin/locale/`](../ovos_wordnet_plugin/locale/) hold all the patterns and answers.
+[Limits](languages.md#limits) lists the relations that get no answer in some languages.
 
 ## Sentences that fail
 
@@ -108,17 +109,17 @@ A sentence that matches no pattern is a bare word, so the engine usually finds n
 
 | Locale | Limit |
 | :--- | :--- |
-| `en-US` | No pattern has the word `synonym`, and none has `an antonym`. Ask for the `lemma` or for `the antonym`. |
+| `en-US` | No pattern has the word `synonym`, and none has `an antonym`. Ask for the `lemma` or for `the antonym` ([skill issue #174](https://github.com/OpenVoiceOS/ovos-skill-wordnet/issues/174)). |
 | `en-US` | No pattern starts with `what is an`, so `what is an apple` does not match. Ask for `the definition of apple`. |
 | `pt-PT` | The antonym, holonym, hypernym and hyponym patterns use `antônimo`, `holônimo`, `hiperônimo` and `hipônimo`. The European spellings with `ó` do not match. |
 | `pt-PT` | `o que é {word}` needs `um` or `uma` before the word. |
-| `it-IT` | The files are machine translations. No antonym pattern has `antonimo`, and no holonym pattern has `olonimo`. |
+| `it-IT` | The `.intent` files are machine translations. No antonym pattern has `antonimo`, and no holonym pattern has `olonimo`. |
 | `de-DE` | `was sind Unterkategorien von {word}` needs `die` before `Unterkategorien`. |
 | `da-DK` | The pattern `hvad er definitionen af` has two zero-width spaces before `{word}`, so typed text does not match it. Use `hvad er en {word}`. |
-| `ca-ES` | The hypernym patterns also take `sinònim`, so a synonym question gets the hypernyms. |
+| `ca-ES` | The hypernym patterns also take `sinònim`, so the engine reads a synonym question as a hypernym question. |
 | `ca-ES` | The definition and lemma patterns need a space after `d'`. |
 | `es-ES` | Each pattern starts with `¿`, so a sentence without it does not match ([issue #24](https://github.com/OpenVoiceOS/ovos-wordnet-plugin/issues/24)). |
-| `eu-ES` | Two hypernym patterns ask for a `holonimo`, so those holonym questions get the hypernyms. |
+| `eu-ES` | Two hypernym patterns ask for a `holonimo`, so the engine reads those holonym questions as hypernym questions. |
 
 ---
 [Home](index.md) · [Next →](languages.md)

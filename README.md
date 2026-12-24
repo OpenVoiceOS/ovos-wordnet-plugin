@@ -71,7 +71,10 @@ print("wheeled vehicle" in passage)   # True
 print(Wordnet.get_holonyms("belting", lang="en"))  # ['belt']
 ```
 
-To ask these questions by voice, use [ovos-skill-wordnet](https://github.com/OpenVoiceOS/ovos-skill-wordnet), which uses this engine.
+To ask about words by voice, use the prerelease of [ovos-skill-wordnet](https://github.com/OpenVoiceOS/ovos-skill-wordnet), which uses this engine.
+The stable release 0.2.6 of the skill uses NLTK instead.
+Some questions about a word relation get a definition or no answer from the skill ([skill issue #174](https://github.com/OpenVoiceOS/ovos-skill-wordnet/issues/174)).
+For example, the skill answers `what is the antonym of {word}` with a definition of the word.
 
 ## Documentation
 

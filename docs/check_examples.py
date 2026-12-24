@@ -165,7 +165,9 @@ keys = {n.args[0].value for n in ast.walk(tree)
 table = rows("README.md", "Key")
 # `lang` is read by the base class AbstractAgentEngine of ovos-plugin-manager
 check("engine configuration keys", sorted(ticked(r[0])[0] for r in table), sorted(keys | {"lang"}))
-check("default translation plugin", '"ovos-translate-plugin-server"' in source, True)
+row = next(r for r in table if ticked(r[0]) == ["translate_plugin"])
+check("default translation plugin", ticked(row[1])[-1],
+      re.search(r'"translation_module", "([^"]+)"', source).group(1))
 entry_points = tomllib.loads((ROOT / "pyproject.toml").read_text())["project"]["entry-points"]
 persona = json.loads(re.search(r"```json\n(.*?)```", page("README.md"), re.S).group(1))
 check("persona handler is the retrieval entry point", persona["handlers"],
