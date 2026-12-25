@@ -113,7 +113,7 @@ A sentence that matches no pattern is a bare word, so the engine usually finds n
 | `en-US` | No pattern starts with `what is an`, so `what is an apple` does not match. Ask for `the definition of apple`. |
 | `pt-PT` | The antonym, holonym, hypernym and hyponym patterns use `antônimo`, `holônimo`, `hiperônimo` and `hipônimo`. The European spellings with `ó` do not match. |
 | `pt-PT` | `o que é {word}` needs `um` or `uma` before the word. |
-| `it-IT` | The `.intent` files are machine translations. No antonym pattern has `antonimo`, and no holonym pattern has `olonimo`. |
+| `it-IT` | The `.intent` files are machine translations. No antonym pattern has `antonimo`, no holonym pattern has `olonimo`, and no hypernym pattern has `iperonimo`. |
 | `de-DE` | `was sind Unterkategorien von {word}` needs `die` before `Unterkategorien`. |
 | `da-DK` | The pattern `hvad er definitionen af` has two zero-width spaces before `{word}`, so typed text does not match it. Use `hvad er en {word}`. |
 | `ca-ES` | The hypernym patterns also take `sinònim`, so the engine reads a synonym question as a hypernym question. |

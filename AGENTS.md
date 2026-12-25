@@ -42,8 +42,9 @@ The tests download lexicons on first use, so they need an internet connection.
 | `license_check.yml`, `pip_audit.yml` | Check dependency licenses and known vulnerabilities |
 | `repo-health.yml`, `release-preview.yml` | Check the repository and preview the release |
 | `release_workflow.yml`, `publish_stable.yml` | Publish the alpha and the stable release |
+| `conventional-label.yml` | Adds a label to a pull request from its conventional title |
 
-The workflows call `OpenVoiceOS/gh-automations`.
+All workflows except `conventional-label.yml` call `OpenVoiceOS/gh-automations`.
 
 ## Rules that the tests enforce
 

@@ -134,8 +134,9 @@ check("pt-PT uses only the circumflex spellings",
       any(word in everything("pt-PT", r) for r in relations
           for word in ("antónimo", "holónimo", "hiperónimo", "hipónimo")), False)
 check("pt-PT definition has an empty article choice", "(uma|um|)" in everything("pt-PT", "definition"), True)
-check("it-IT has no 'antonimo' and no 'olonimo'",
-      ["antonimo" in everything("it-IT", "antonym"), "olonimo" in everything("it-IT", "holonym")], [False, False])
+check("it-IT has no 'antonimo', no 'olonimo' and no 'iperonimo'",
+      ["antonimo" in everything("it-IT", "antonym"), "olonimo" in everything("it-IT", "holonym"),
+       "iperonimo" in everything("it-IT", "hypernym")], [False, False, False])
 check("de-DE hyponym has an empty article choice", "(die|)" in everything("de-DE", "hyponym"), True)
 check("da-DK definition has zero-width spaces", "af \u200b\u200b{word}" in everything("da-DK", "definition"), True)
 check("ca-ES hypernym takes 'sinònim'", "sinònim" in everything("ca-ES", "hypernym"), True)
