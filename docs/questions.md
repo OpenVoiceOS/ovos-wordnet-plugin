@@ -109,7 +109,7 @@ A sentence that matches no pattern is a bare word, so the engine usually finds n
 
 | Locale | Limit |
 | :--- | :--- |
-| `en-US` | No pattern has the word `synonym`, and none has `an antonym`. Ask for the `lemma` or for `the antonym` ([skill issue #174](https://github.com/OpenVoiceOS/ovos-skill-wordnet/issues/174)). |
+| `en-US` | No pattern has the word `synonym`, and none has `an antonym`. Ask for the `lemma` or for `the antonym`. |
 | `en-US` | No pattern starts with `what is an`, so `what is an apple` does not match. Ask for `the definition of apple`. |
 | `pt-PT` | The antonym, holonym, hypernym and hyponym patterns use `antônimo`, `holônimo`, `hiperônimo` and `hipônimo`. The European spellings with `ó` do not match. |
 | `pt-PT` | `o que é {word}` needs `um` or `uma` before the word. |
