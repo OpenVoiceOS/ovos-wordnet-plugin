@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.7a2](https://github.com/OpenVoiceOS/ovos-wordnet-plugin/tree/0.1.7a2) (2026-12-26)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-wordnet-plugin/compare/0.1.7a1...0.1.7a2)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#28](https://github.com/OpenVoiceOS/ovos-wordnet-plugin/pull/28) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.7a1](https://github.com/OpenVoiceOS/ovos-wordnet-plugin/tree/0.1.7a1) (2026-10-22)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-wordnet-plugin/compare/0.1.6a1...0.1.7a1)
