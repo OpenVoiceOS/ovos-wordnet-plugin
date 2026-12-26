@@ -104,7 +104,7 @@ The files under [`ovos_wordnet_plugin/locale/`](../ovos_wordnet_plugin/locale/) 
 
 ## Sentences that fail
 
-These limits come from the locale files.
+These limits come from the locale files. [Issue #27](https://github.com/OpenVoiceOS/ovos-wordnet-plugin/issues/27) tracks each row that names no other issue.
 A sentence that matches no pattern is a bare word, so the engine usually finds nothing.
 
 | Locale | Limit |
